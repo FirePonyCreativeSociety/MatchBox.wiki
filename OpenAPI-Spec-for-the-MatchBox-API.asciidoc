@@ -1,3 +1,5 @@
+The following JSON doc is to be imported with tools such as https://swagger.io/tools/swagger-codegen/[Swagger Codegen]
+
 [source,json]
 ----
 {
