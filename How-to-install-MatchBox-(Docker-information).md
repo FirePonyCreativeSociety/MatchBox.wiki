@@ -38,11 +38,11 @@ Finally, I am planning to add some backup features for the SqLite database.
 ### Password
 | Variable | Description | Default |
 | ------------- |:-------------|:-------------|
-| MinLength | The minimum password length.| 8 |
-| RequireLowercase | A lowercase character is required.| false |
-| RequireUppercase | An uppercase character is required.| false |
-| RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
-| RequireDigit | A number is required. | false |
+| MatchBoxSettings:Password:MinLength | The minimum password length.| 8 |
+| MatchBoxSettings:Password:RequireLowercase | A lowercase character is required.| false |
+| MatchBoxSettings:Password:RequireUppercase | An uppercase character is required.| false |
+| MatchBoxSettings:Password:RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
+| MatchBoxSettings:Password:RequireDigit | A number is required. | false |
 
 ### User
 
