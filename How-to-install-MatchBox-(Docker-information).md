@@ -19,26 +19,26 @@ The following environment variables control many options of MatchBox.
 ConnectionStrings:MatchBox
 
 ### JWT
-| Variable | Description |
-| ------------- |-------------|
-| MatchBoxSettings:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation. Defaults to '2BFD74B8X07A1X44A9X8452X5B0FB629E0B69EF1CF7DX89DCX48E3X838DX82B0670483DB1C6727DEX0A46X42F5X9BE8X3248A89772FD'|
+| Variable | Description | Default |
+| ------------- |-------------|-------------|
+| MatchBoxSettings:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
 
 ### Password
-| Variable | Description |
-| ------------- |-------------|
-| MinLength | The minimum password length. Defaults to 8 |
-| RequireLowercase | A lowercase character is required. Defaults to false |
-| RequireUppercase | An uppercase character is required. Defaults to false |
-| RequireNonAlphanumeric | A non alphanumeric character is required. Defaults to false | |
-| RequireDigit | A number is required. Defaults to false | |
+| Variable | Description | Default |
+| ------------- |:-------------|:-------------|
+| MinLength | The minimum password length.| 8 |
+| RequireLowercase | A lowercase character is required.| false |
+| RequireUppercase | An uppercase character is required.| false |
+| RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
+| RequireDigit | A number is required. | false |
 
 ### User
 
-| Variable | Description |
-| ------------- |-------------|
-| MatchBoxSettings:User:MaxFailedAccessAttempts|Sets the number of failed access attempts allowed before a user is locked out. Defaults to 3.|
-| MatchBoxSettings:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. Defaults to 5 minutes.|
-| MatchBoxSettings:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. Defaults to 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._@+' |
+| Variable | Description | Default |
+| ------------- |-------------|-------------|
+| MatchBoxSettings:User:MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
+| MatchBoxSettings:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
+| MatchBoxSettings:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
 
 
 
