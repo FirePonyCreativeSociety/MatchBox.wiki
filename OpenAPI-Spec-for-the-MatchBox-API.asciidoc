@@ -9,33 +9,168 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
     "version": "v1"
   },
   "paths": {
-    "/api/Users/Authenticate": {
+    "/api/Groups": {
       "post": {
         "tags": [
-          "Users"
+          "Groups"
         ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/AuthenticationModel"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/AuthenticationModel"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/AuthenticationModel"
+        "parameters": [
+          {
+            "name": "GroupId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "CreatedOn",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "Name",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            }
+          },
+          {
+            "name": "Description",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            }
+          },
+          {
+            "name": "GroupUsers",
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/UserGroup"
+              },
+              "nullable": true
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
               }
             }
           }
         },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Groups"
+        ],
+        "parameters": [
+          {
+            "name": "Skip",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "nullable": true
+            }
+          },
+          {
+            "name": "Take",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "nullable": true
+            }
+          },
+          {
+            "name": "Include",
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "nullable": true
+            }
+          },
+          {
+            "name": "SortBy",
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "nullable": true
+            }
+          }
+        ],
         "responses": {
           "200": {
-            "description": "Success"
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Group"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Group"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Group"
+                  }
+                }
+              }
+            }
           }
         },
         "security": [
@@ -45,33 +180,85 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
         ]
       }
     },
-    "/api/Users/ResetPassword": {
-      "post": {
+    "/api/Groups/{id}": {
+      "delete": {
         "tags": [
-          "Users"
+          "Groups"
         ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ResetPasswordModel"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ResetPasswordModel"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/ResetPasswordModel"
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
               }
             }
           }
         },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Groups"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
         "responses": {
           "200": {
-            "description": "Success"
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Group"
+                }
+              }
+            }
           }
         },
         "security": [
@@ -81,26 +268,31 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
         ]
       }
     },
-    "/api/Users/ChangePassword": {
+    "/api/Users/Login": {
       "post": {
         "tags": [
           "Users"
         ],
         "requestBody": {
           "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginModel"
+              }
+            },
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/ChangePasswordModel"
+                "$ref": "#/components/schemas/LoginModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/ChangePasswordModel"
+                "$ref": "#/components/schemas/LoginModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/ChangePasswordModel"
+                "$ref": "#/components/schemas/LoginModel"
               }
             }
           }
@@ -124,6 +316,21 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
         ],
         "parameters": [
           {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "IsDisabled",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
             "name": "UserName",
             "in": "query",
             "required": true,
@@ -136,7 +343,17 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
             "in": "query",
             "required": true,
             "schema": {
-              "type": "string"
+              "type": "string",
+              "format": "email"
+            }
+          },
+          {
+            "name": "DateOfBirth",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
             }
           },
           {
@@ -164,26 +381,6 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
             }
           },
           {
-            "name": "DateOfBirth",
-            "in": "query",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "date-time"
-            }
-          },
-          {
-            "name": "Attributes",
-            "in": "query",
-            "schema": {
-              "type": "array",
-              "items": {
-                "$ref": "#/components/schemas/CustomClaim"
-              },
-              "nullable": true
-            }
-          },
-          {
             "name": "UserGroups",
             "in": "query",
             "schema": {
@@ -192,14 +389,6 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
                 "$ref": "#/components/schemas/UserGroup"
               },
               "nullable": true
-            }
-          },
-          {
-            "name": "Id",
-            "in": "query",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
             }
           }
         ],
@@ -237,26 +426,42 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
         ],
         "parameters": [
           {
-            "name": "skip",
+            "name": "Skip",
             "in": "query",
             "schema": {
               "type": "integer",
-              "format": "int32"
+              "format": "int32",
+              "nullable": true
             }
           },
           {
-            "name": "take",
+            "name": "Take",
             "in": "query",
             "schema": {
               "type": "integer",
-              "format": "int32"
+              "format": "int32",
+              "nullable": true
             }
           },
           {
-            "name": "orderBy",
+            "name": "Include",
             "in": "query",
             "schema": {
-              "type": "string",
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "nullable": true
+            }
+          },
+          {
+            "name": "SortBy",
+            "in": "query",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
               "nullable": true
             }
           }
@@ -386,64 +591,64 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
           }
         ]
       }
+    },
+    "/api/Utility": {
+      "get": {
+        "tags": [
+          "Utility"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        },
+        "security": [
+          {
+            "Bearer": [ ]
+          }
+        ]
+      }
     }
   },
   "components": {
     "schemas": {
-      "AuthenticationModel": {
+      "User": {
         "required": [
-          "password",
-          "userNameOrEmail"
+          "dateOfBirth",
+          "email",
+          "firstName",
+          "lastName",
+          "userName"
         ],
         "type": "object",
         "properties": {
-          "userNameOrEmail": {
+          "userId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isDisabled": {
+            "type": "boolean"
+          },
+          "userName": {
             "type": "string"
           },
-          "password": {
-            "type": "string"
-          }
-        },
-        "additionalProperties": false
-      },
-      "ResetPasswordModel": {
-        "required": [
-          "userIdOrEmail"
-        ],
-        "type": "object",
-        "properties": {
-          "userIdOrEmail": {
-            "type": "string"
-          }
-        },
-        "additionalProperties": false
-      },
-      "ChangePasswordModel": {
-        "required": [
-          "newPassword",
-          "oldPassword"
-        ],
-        "type": "object",
-        "properties": {
-          "oldPassword": {
+          "email": {
+            "type": "string",
+            "format": "email"
+          },
+          "dateOfBirth": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "firstName": {
             "type": "string"
           },
-          "newPassword": {
-            "type": "string"
-          }
-        },
-        "additionalProperties": false
-      },
-      "Group": {
-        "type": "object",
-        "properties": {
-          "name": {
+          "middleName": {
             "type": "string",
             "nullable": true
           },
-          "description": {
-            "type": "string",
-            "nullable": true
+          "lastName": {
+            "type": "string"
           },
           "userGroups": {
             "type": "array",
@@ -451,10 +656,42 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
               "$ref": "#/components/schemas/UserGroup"
             },
             "nullable": true
-          },
-          "id": {
+          }
+        },
+        "additionalProperties": false
+      },
+      "Group": {
+        "required": [
+          "createdOn",
+          "name"
+        ],
+        "type": "object",
+        "properties": {
+          "groupId": {
             "type": "integer",
             "format": "int32"
+          },
+          "createdOn": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "groupUsers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserGroup"
+            },
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -479,74 +716,18 @@ The following JSON doc is to be imported with tools such as https://swagger.io/t
         },
         "additionalProperties": false
       },
-      "User": {
+      "LoginModel": {
         "required": [
-          "dateOfBirth",
-          "email",
-          "firstName",
-          "lastName",
-          "userName"
+          "password",
+          "usernameOrEmail"
         ],
         "type": "object",
         "properties": {
-          "userName": {
+          "usernameOrEmail": {
             "type": "string"
           },
-          "email": {
+          "password": {
             "type": "string"
-          },
-          "firstName": {
-            "type": "string"
-          },
-          "middleName": {
-            "type": "string",
-            "nullable": true
-          },
-          "lastName": {
-            "type": "string"
-          },
-          "dateOfBirth": {
-            "type": "string",
-            "format": "date-time"
-          },
-          "attributes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/CustomClaim"
-            },
-            "nullable": true
-          },
-          "userGroups": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/UserGroup"
-            },
-            "nullable": true
-          },
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "additionalProperties": false
-      },
-      "CustomClaim": {
-        "type": "object",
-        "properties": {
-          "user": {
-            "$ref": "#/components/schemas/User"
-          },
-          "name": {
-            "type": "string",
-            "nullable": true
-          },
-          "value": {
-            "type": "string",
-            "nullable": true
-          },
-          "id": {
-            "type": "integer",
-            "format": "int32"
           }
         },
         "additionalProperties": false
