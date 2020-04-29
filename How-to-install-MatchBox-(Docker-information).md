@@ -5,7 +5,11 @@ Written in C# on top of .NET Core 3.1, MatchBox should be able to run on both Wi
 ## Docker Hub
 The repository of MatchBox is [here](https://hub.docker.com/repository/docker/afederici1975/matchbox).
 
-To download it, use the command line 'docker pull afederici1975/matchbox:latest'
+To download it, use the command line **docker pull afederici1975/matchbox:latest**
+
+To run it, use the command line **docker run -d -p 18080:80 -p 18443:443 afederici1975/matchbox**
+
+To test it, go to **http://127.0.0.1:18080/swagger/index.html**
 
 ## Configuration options
 
@@ -15,10 +19,18 @@ The following environment variables control many options of MatchBox.
 ConnectionStrings:MatchBox
 
 ### JWT
-MatchBoxSettings:Jwt:IssuerSigningKey
+| Variable | Description |
+| ------------- |-------------|
+| MatchBoxSettings:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation. Defaults to '2BFD74B8X07A1X44A9X8452X5B0FB629E0B69EF1CF7DX89DCX48E3X838DX82B0670483DB1C6727DEX0A46X42F5X9BE8X3248A89772FD'|
 
 ### Password
-
+| Variable | Description |
+| ------------- |-------------|
+| MinLength | The minimum password length. Defaults to 8 |
+| RequireLowercase | A lowercase character is required. Defaults to false |
+| RequireUppercase | An uppercase character is required. Defaults to false |
+| RequireNonAlphanumeric | A non alphanumeric character is required. Defaults to false | |
+| RequireDigit | A number is required. Defaults to false | |
 
 ### User
 
