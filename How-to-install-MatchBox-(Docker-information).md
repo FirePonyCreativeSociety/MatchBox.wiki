@@ -10,7 +10,9 @@ To download it, use the command line **docker pull afederici1975/matchbox:latest
 To run it, use the command line **docker run -d -p 18080:80 -p 18443:443 afederici1975/matchbox**
 
 To test it, use
+
  **http://127.0.0.1:18080/api/Utility**
+
  **http://127.0.0.1:18080/swagger/index.html** 
 
 ## Configuration options
