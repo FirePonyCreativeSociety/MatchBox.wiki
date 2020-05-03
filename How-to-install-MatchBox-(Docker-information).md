@@ -9,11 +9,18 @@ To download it, use the command line **docker pull afederici1975/matchbox:latest
 
 To run it, use the command line **docker run -d -p 18080:80 -p 18443:443 afederici1975/matchbox**
 
-To test it, use
-
  **http://127.0.0.1:18080/api/Utility**
-
  **http://127.0.0.1:18080/swagger/index.html** 
+
+**To test login and functions it, you can use any of the following auto-created accounts: AleF, Zac, MrK, Meta, Grins.**
+**The default password for all of them is "Pass@1234".**
+Use /api/Authentication/Login to enter the information and, upon successful login, you should get a response with the embedded JWT, the user's name and email. Once you copied the JWT, click on the Authorize button (top/right) and enter 
+"bearer <the JWT>" and click Authorize. From this moment on, the JWT will be sent with the following calls and you will be able to use APIs of the Users, Groups and Utility endpoints.
+
+
+# Default users and passwords
+
+The following users 
 
 ## Configuration options
 
