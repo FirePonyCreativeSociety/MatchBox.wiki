@@ -23,10 +23,6 @@ Once you copied the JWT to the clipboard, click on the Authorize button (top/rig
 
 From this moment on, the JWT will be sent with HTTP calls and you will be able to use APIs of the Users, Groups and Utility endpoints.
 
-# Default users and passwords
-
-The following users 
-
 ## Configuration options
 
 The following environment variables control many options of MatchBox.
