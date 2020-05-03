@@ -35,7 +35,7 @@ If the connection string is in the form 'Server=host\\instance;Database=name;[Tr
 | MatchBox:Security:JwtIssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
 | MatchBox:Security:CorsOrigins:0 | The first accepted origin | |
 | . | | |
-| MatchBox:Security:CorsOrigins:x | The xth accepted origin | |
+| MatchBox:Security:CorsOrigins:X | The Xth accepted origin | |
 
 ### Password
 | Variable | Description | Default |
