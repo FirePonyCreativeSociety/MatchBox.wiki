@@ -52,7 +52,7 @@ Finally, I am planning to add some backup features for the SqLite database.
 | MatchBox:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
 | MatchBox:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
 
-###Email
+### Email
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
