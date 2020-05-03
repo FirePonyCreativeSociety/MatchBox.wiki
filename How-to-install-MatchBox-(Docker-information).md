@@ -6,8 +6,11 @@ Written in C# on top of .NET Core 3.1, MatchBox should be able to run on both Wi
 The repository of MatchBox is [here](https://hub.docker.com/repository/docker/afederici1975/matchbox).
 
 To download it, use the command line **docker pull afederici1975/matchbox:latest**
+
 To run it, use the command line **docker run -d -p 18080:80 -p 18443:443 afederici1975/matchbox**
+
 To test it go to:
+
  **http://127.0.0.1:18080/api/Utility**
  **http://127.0.0.1:18080/swagger/index.html** 
 
