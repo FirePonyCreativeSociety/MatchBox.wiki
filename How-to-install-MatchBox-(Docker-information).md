@@ -22,13 +22,12 @@ The following environment variables control many options of MatchBox.
 ### Database
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| ConnectionStrings:MatchBox | The connection string to the MatxhBox database | Filename=MatchBox.db |
+| ConnectionStrings:MatchBox | The connection string to the MatchBox database | Filename=MatchBox.db |
 
 IMPORTANT: MatchBox supports SqLite (default) and Microsoft SQL Server (Express or commercial). By default it creates a local SqLite instance and the relative file inside the container. This means that **the database will be lost if we stop and restart the container**. **I am not yet sure how to create external drives in Docker, but if you do, you should have enough control using this option. **
 
-If the connection string is in the form 'Server=host\\instance;Database=name;' it will use the Microsoft SQL server provider. If we want to go this route, we'll need to host a Sql Server express instance somewhere in Docker and setup this value to reach the server.
+If the connection string is in the form 'Server=host\\instance;Database=name;[Trusted_Connection=True]' it will use the Microsoft SQL server provider. If we want to go this route, we'll need to host a Sql Server express instance somewhere in Docker and setup this value to reach the server.
 
-Finally, I am planning to add some backup features for the SqLite database.
 
 ### JWT
 | Variable | Description | Default |
