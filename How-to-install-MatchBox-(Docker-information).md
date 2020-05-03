@@ -16,9 +16,12 @@ To test it go to:
 
 **To test login and functions it, you can use any of the following auto-created accounts: AleF, Zac, MrK, Meta, Grins.**
 **The default password for all of them is "Pass@1234".**
-Use /api/Authentication/Login to enter the information and, upon successful login, you should get a response with the embedded JWT, the user's name and email. Once you copied the JWT, click on the Authorize button (top/right) and enter 
-"bearer <the JWT>" and click Authorize. From this moment on, the JWT will be sent with the following calls and you will be able to use APIs of the Users, Groups and Utility endpoints.
+Use /api/Authentication/Login to enter the information and, upon successful login, you should get a response with the embedded JWT, the user's name and email. 
 
+Once you copied the JWT to the clipboard, click on the Authorize button (top/right) and enter 
+"bearer <your JWT>" and click Authorize. 
+
+From this moment on, the JWT will be sent with HTTP calls and you will be able to use APIs of the Users, Groups and Utility endpoints.
 
 # Default users and passwords
 
