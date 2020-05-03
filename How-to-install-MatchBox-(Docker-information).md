@@ -33,26 +33,35 @@ Finally, I am planning to add some backup features for the SqLite database.
 ### JWT
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBoxSettings:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
+| MatchBox:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
 
 ### Password
 | Variable | Description | Default |
 | ------------- |:-------------|:-------------|
-| MatchBoxSettings:Password:MinLength | The minimum password length.| 8 |
-| MatchBoxSettings:Password:RequireLowercase | A lowercase character is required.| false |
-| MatchBoxSettings:Password:RequireUppercase | An uppercase character is required.| false |
-| MatchBoxSettings:Password:RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
-| MatchBoxSettings:Password:RequireDigit | A number is required. | false |
+| MatchBox:Password:MinLength | The minimum password length.| 8 |
+| MatchBox:Password:RequireLowercase | A lowercase character is required.| false |
+| MatchBox:Password:RequireUppercase | An uppercase character is required.| false |
+| MatchBox:Password:RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
+| MatchBox:Password:RequireDigit | A number is required. | false |
 
 ### User
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBoxSettings:User:MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
-| MatchBoxSettings:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
-| MatchBoxSettings:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
+| MatchBox:User:MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
+| MatchBox:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
+| MatchBox:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
 
+###Email
 
+| Variable | Description | Default |
+| ------------- |-------------|-------------|
+| MatchBox:Email:From|  | donotreply@devtests.local |
+| MatchBox:Email:SmtpServer|  | localhost |
+| MatchBox:Email:Port|  | 25 |
+| MatchBox:Email:UserName|  | adminuser@devtests.local |
+| MatchBox:Email:Password|  | password |
+| MatchBox:Email:UseSSL|  |  true |
 
 
 
