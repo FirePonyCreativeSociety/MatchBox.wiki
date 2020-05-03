@@ -29,10 +29,13 @@ IMPORTANT: MatchBox supports SqLite (default) and Microsoft SQL Server (Express 
 If the connection string is in the form 'Server=host\\instance;Database=name;[Trusted_Connection=True]' it will use the Microsoft SQL server provider. If we want to go this route, we'll need to host a Sql Server express instance somewhere in Docker and setup this value to reach the server.
 
 
-### JWT
+### Security
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBox:Jwt:IssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
+| MatchBox:Security:JwtIssuerSigningKey | Sets the security key that is to be used for signature validation.| hardcoded value |
+| MatchBox:Security:CorsOrigins:0 | The first accepted origin | |
+| . | | |
+| MatchBox:Security:CorsOrigins:x | The xth accepted origin | |
 
 ### Password
 | Variable | Description | Default |
