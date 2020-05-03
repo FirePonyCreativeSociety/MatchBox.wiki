@@ -49,7 +49,7 @@ If the connection string is in the form 'Server=host\\instance;Database=name;[Tr
 
 ### Security
 
-These settings control the [JWT](https://jwt.io/)signing key and [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).
+These settings control the [JWT](https://jwt.io/) signing key and [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
