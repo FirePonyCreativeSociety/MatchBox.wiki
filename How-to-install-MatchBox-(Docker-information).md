@@ -19,7 +19,7 @@ To test it go to:
 Use /api/Authentication/Login to enter the information and, upon successful login, you should get a response with the embedded JWT, the user's name and email. 
 
 Once you copied the JWT to the clipboard, click on the Authorize button (top/right) and enter 
-"bearer <your JWT>" and click Authorize. 
+"bearer [your JWT]" and click Authorize. 
 
 From this moment on, the JWT will be sent with HTTP calls and you will be able to use APIs of the Users, Groups and Utility endpoints.
 
