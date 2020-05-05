@@ -34,7 +34,7 @@ MatchBox supports SqLite (default) and Microsoft SQL Server (Express or commerci
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| ConnectionStrings:MatchBox | The connection string to the MatchBox database | Filename=MatchBox.db |
+| ConnectionStrings__MatchBox | The connection string to the MatchBox database | Filename=MatchBox.db |
 
 IMPORTANT: By default it creates a local SqLite instance and the relative file inside the container. This means that **the database will be lost if we stop and restart the container**. 
 
@@ -49,10 +49,10 @@ These settings control the [JWT](https://jwt.io/) signing key and [CORS](https:/
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBox:Security:JwtIssuerSigningKey | Sets the security key that is to be used for JWT validation.| hardcoded value |
-| MatchBox:Security:CorsOrigins:0 | The first accepted origin | |
+| MatchBox__Security__JwtIssuerSigningKey | Sets the security key that is to be used for JWT validation.| hardcoded value |
+| MatchBox__Security__CorsOrigins__0 | The first accepted origin | |
 | . | | |
-| MatchBox:Security:CorsOrigins:X | The Xth accepted origin | |
+| MatchBox__Security__CorsOrigins__X | The Xth accepted origin | |
 
 ### Password
 
@@ -60,11 +60,11 @@ These settings control the rules for passwords.
 
 | Variable | Description | Default |
 | ------------- |:-------------|:-------------|
-| MatchBox:Password:MinLength | The minimum password length.| 8 |
-| MatchBox:Password:RequireLowercase | A lowercase character is required.| false |
-| MatchBox:Password:RequireUppercase | An uppercase character is required.| false |
-| MatchBox:Password:RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
-| MatchBox:Password:RequireDigit | A number is required. | false |
+| MatchBox__Password__MinLength | The minimum password length.| 8 |
+| MatchBox__Password__RequireLowercase | A lowercase character is required.| false |
+| MatchBox__Password__RequireUppercase | An uppercase character is required.| false |
+| MatchBox__Password__RequireNonAlphanumeric | A non alphanumeric character is required. | false | 
+| MatchBox__Password__RequireDigit | A number is required. | false |
 
 ### User
 
@@ -72,9 +72,9 @@ These settings control aspects of user login and lock out.
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBox:User:MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
-| MatchBox:User:LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
-| MatchBox:User:AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
+| MatchBox__User__MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
+| MatchBox__User__LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
+| MatchBox__User__AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
 
 ### Email
 
@@ -82,12 +82,12 @@ Controls how the Utility service will send emails. You noticed you can send emai
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBox:Email:From|  | donotreply@devtests.local |
-| MatchBox:Email:SmtpServer|  | localhost |
-| MatchBox:Email:Port|  | 25 |
-| MatchBox:Email:UserName|  | adminuser@devtests.local |
-| MatchBox:Email:Password|  | password |
-| MatchBox:Email:UseSSL|  |  true |
+| MatchBox__Email__From|  | donotreply@devtests.local |
+| MatchBox__Email__SmtpServer|  | localhost |
+| MatchBox__Email__Port|  | 25 |
+| MatchBox__Email__UserName|  | adminuser@devtests.local |
+| MatchBox__Email__Password|  | password |
+| MatchBox__Email__UseSSL|  |  true |
 
 
 
