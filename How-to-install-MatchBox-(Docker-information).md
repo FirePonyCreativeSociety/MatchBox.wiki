@@ -53,7 +53,6 @@ These settings control the [JWT](https://jwt.io/) signing key and [CORS](https:/
 | MatchBox__Security__AdminKey | Sets and determines the value of the 'AdminKey' HEADER for functions that require it.| |
 | MatchBox__Security__JwtIssuerSigningKey | Sets the value to use when signing the JWT.| 
 | MatchBox__Security__CorsOrigins__0 | The first accepted origin | |
-| . | | |
 | MatchBox__Security__CorsOrigins__X | The Xth accepted origin | |
 
 ### Password
