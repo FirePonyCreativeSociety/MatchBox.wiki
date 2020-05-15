@@ -12,6 +12,7 @@ To run it, use the command line **docker run -d -p 18080:80 -p 18443:443 afederi
 To test it go to:
 
  **http://127.0.0.1:18080/api/Utility**
+
  **http://127.0.0.1:18080/swagger/index.html** 
 
 **To test login and functions it, you can use any of the following auto-created accounts: AleF, Zac, MrK, Meta, Grins.**
@@ -49,7 +50,8 @@ These settings control the [JWT](https://jwt.io/) signing key and [CORS](https:/
 
 | Variable | Description | Default |
 | ------------- |-------------|-------------|
-| MatchBox__Security__JwtIssuerSigningKey | Sets the security key that is to be used for JWT validation.| hardcoded value |
+| MatchBox__Security__AdminKey | Sets and determines the value of the 'AdminKey' HEADER for functions that require it.| |
+| MatchBox__Security__JwtIssuerSigningKey | Sets the value to use when signing the JWT.| 
 | MatchBox__Security__CorsOrigins__0 | The first accepted origin | |
 | . | | |
 | MatchBox__Security__CorsOrigins__X | The Xth accepted origin | |
