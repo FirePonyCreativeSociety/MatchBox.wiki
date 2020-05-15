@@ -1,3 +1,4 @@
-The swagger spec has been removed from here.
-Please obtain the new spec by using the development or production servers.
-<I am gonna update this soon with a real URL>
+The swagger spec has been removed from here...
+Go fetch it at...
+
+http://matchbox-dev2.eastus.azurecontainer.io/swagger/index.html
