@@ -2,7 +2,7 @@
 
 [Swagger Page](http://matchbox-dev3.eastus.azurecontainer.io/swagger)
 
-IP: address 52.191.33.56 (Public)
+IP: 52.191.33.56 (Public)
 
 FQDN: matchbox-dev3.eastus.azurecontainer.io
 
