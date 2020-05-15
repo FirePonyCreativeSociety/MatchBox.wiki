@@ -1,8 +1,10 @@
-# Welcome to the MatchBox wiki!
+## General
 
-## Introduction
-MatchBox is available on Docker Hub and is meant to be installed using Docker.
-Written in C# on top of .NET Core 3.1, MatchBox should be able to run on both Windows and Linux.
+[Swagger Page](http://matchbox-dev3.eastus.azurecontainer.io/swagger)
+
+IP: address 52.191.33.56 (Public)
+
+FQDN: matchbox-dev3.eastus.azurecontainer.io
 
 ## Docker Hub
 The repository of MatchBox is [here](https://hub.docker.com/repository/docker/afederici1975/matchbox).
