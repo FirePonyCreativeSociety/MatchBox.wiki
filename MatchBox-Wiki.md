@@ -82,6 +82,7 @@ These settings control aspects of user login and lock out.
 | MatchBox__User__MaxFailedAccessAttempts| Sets the number of failed access attempts allowed before a user is locked out.| 3 |
 | MatchBox__User__LockoutDurationInMinutes| Sets the number of minutes a user is locked out for when a lockout occurs. | 5 |
 | MatchBox__User__AllowedUserNameCharacters |  Gets or sets the list of allowed characters in the username used to validate user names. | characters, numbers and '-._@+' |
+| **MatchBox__User__DefaultUserClaims** |  A list of claims to be added to users created using the RegisterNewUser() API (e.g. "aud=pyromania;claim2=valueTwo;etc=etc")|  |
 
 ### Email
 
