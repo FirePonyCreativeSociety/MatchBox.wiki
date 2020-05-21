@@ -1,12 +1,12 @@
 ## General
 
-[Swagger Spec](http://104.45.191.255/swagger/3.0.2/swagger.json)
+[Swagger Spec](http://updating...104.45.191.255/swagger/3.0.2/swagger.json)
 
-[Swagger Page](http://matchbox-dev3.eastus.azurecontainer.io/swagger)
+[Swagger Page](http://updating...matchbox-dev3.eastus.azurecontainer.io/swagger)
 
-IP: 104.45.191.255 (Public)
+IP: updating... (Public)
 
-FQDN: matchbox-dev3.eastus.azurecontainer.io
+FQDN: updating....eastus.azurecontainer.io
 
 ## Docker Hub
 The repository of MatchBox is [here](https://hub.docker.com/repository/docker/afederici1975/matchbox).
